@@ -1,0 +1,12 @@
+{
+  "name": "Indulgence Certificate – Severe",
+  "description": "A Severe-tier soulbound Indulgence Certificate for significant spiritual burdens transformed through a rite of profound forgiveness.",
+  "image": "https://raw.githubusercontent.com/indulgenced-app/indulgence-raw/main/tier-3.jpg",
+  "external_url": "https://buy-indulgence.com/",
+  "attributes": [
+    { "trait_type": "Tier", "value": "Severe" },
+    { "trait_type": "Soulbound", "value": "Yes" },
+    { "trait_type": "Protocol", "value": "HolyConfessionStripe" }
+  ]
+}
+

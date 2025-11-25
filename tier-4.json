@@ -1,0 +1,12 @@
+{
+  "name": "Indulgence Certificate – Ultimate",
+  "description": "An Ultimate-tier soulbound Indulgence Certificate symbolizing complete transcendence and the highest form of spiritual purification.",
+  "image": "https://raw.githubusercontent.com/indulgenced-app/indulgence-raw/main/tier-4.jpg",
+  "external_url": "https://buy-indulgence.com/",
+  "attributes": [
+    { "trait_type": "Tier", "value": "Ultimate" },
+    { "trait_type": "Soulbound", "value": "Yes" },
+    { "trait_type": "Protocol", "value": "HolyConfessionStripe" }
+  ]
+}
+

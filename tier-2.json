@@ -1,0 +1,12 @@
+{
+  "name": "Indulgence Certificate – Heavy",
+  "description": "A Heavy-tier soulbound Indulgence Certificate, symbolizing the release of burdens that demanded courage, honesty, and spiritual resolve.",
+  "image": "https://raw.githubusercontent.com/indulgenced-app/indulgence-raw/main/tier-2.jpg",
+  "external_url": "https://buy-indulgence.com/",
+  "attributes": [
+    { "trait_type": "Tier", "value": "Heavy" },
+    { "trait_type": "Soulbound", "value": "Yes" },
+    { "trait_type": "Protocol", "value": "HolyConfessionStripe" }
+  ]
+}
+

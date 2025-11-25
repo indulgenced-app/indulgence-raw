@@ -1,0 +1,12 @@
+{
+  "name": "Indulgence Certificate – Light",
+  "description": "A Light-tier soulbound Indulgence Certificate representing a gentle act of release, clarity, and spiritual renewal.",
+  "image": "https://raw.githubusercontent.com/indulgenced-app/indulgence-raw/main/tier-0.jpg",
+  "external_url": "https://buy-indulgence.com/",
+  "attributes": [
+    { "trait_type": "Tier", "value": "Light" },
+    { "trait_type": "Soulbound", "value": "Yes" },
+    { "trait_type": "Protocol", "value": "HolyConfessionStripe" }
+  ]
+}
+

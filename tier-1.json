@@ -1,0 +1,12 @@
+{
+  "name": "Indulgence Certificate – Moderate",
+  "description": "A Moderate-tier soulbound Indulgence Certificate marking a deeper act of forgiveness, acceptance, and inner transformation.",
+  "image": "https://raw.githubusercontent.com/indulgenced-app/indulgence-raw/main/tier-1.jpg",
+  "external_url": "https://buy-indulgence.com/",
+  "attributes": [
+    { "trait_type": "Tier", "value": "Moderate" },
+    { "trait_type": "Soulbound", "value": "Yes" },
+    { "trait_type": "Protocol", "value": "HolyConfessionStripe" }
+  ]
+}
+
